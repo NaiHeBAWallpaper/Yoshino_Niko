@@ -1,3 +1,5 @@
+![Yoshino Niko wallpaper preview](assets/loading.jpg)
+
 # Yoshino Niko
 
 A Blue Archive web wallpaper for Wallpaper Engine.
